@@ -1,15 +1,8 @@
 <p align="center">
   <img width="1000" alt="Eric James" src="https://github.com/ericbjames/ericbjames/assets/101911329/10ea169a-01c6-47c8-ade1-f7fe25dfede7">
 </p>
-
-Hi, I'm Eric! I'm a Business Intelligence analyst growing into data engineering. Most of my time goes to building reporting solutions and ETL pipelines: designing SQL/SSIS data flows, modeling warehouse tables, and doing the analytics myself, which means building the pipelines when they don't exist.
-
-My path here is a little unusual, and it's become my favorite thing about how I work. I started at Apple in People Ops and L&D Analytics, so I've sat on the business side of the data and know what people actually need from it. Along the way I found I liked building the pipelines more than the statistical analysis on top, and got serious about it through [Data Engineering Camp](https://dataengineercamp.com/). I work across SQL, SSIS, and Power BI, and I'm building toward the modern data stack. Always happy to connect, so feel free to reach out. Cheers!
-
-### What I'm interested in right now
-- Going deeper into the modern data stack (dbt, cloud warehousing, orchestration) beyond the on-prem tools I use day to day.
-- Enabling data privacy through better data engineering.
-- Making data engineering more accessible for small and medium-size businesses.
+Hi, I'm Eric 👋
+I began at Apple in People Ops and L&D Analytics, on the business side of the data. Over time I realized I liked building the pipelines and models for data more than the statistical analysis on top, so I went deep through [Data Engineering Camp](https://dataengineercamp.com/). Today I'm a Data Engineer at The Family Security Plan. The projects below are where that started.
 
 ### How to reach me
 - LinkedIn: https://www.linkedin.com/in/ericbjames/
@@ -26,7 +19,7 @@ My path here is a little unusual, and it's become my favorite thing about how I 
 <code><img height="30" title="Preset" alt="Preset" src="https://github.com/ericbjames/ericbjames/assets/101911329/6433c6cf-038a-4f29-b31c-3ed3daba7101"></code>
 
 - **Project Overview**: Designed a cloud-based end-to-end data pipeline using Lichess’ API game data to evaluate chess game openings from top players.
-- **Tools & Techniques**: Employed modern data engineering tools and techniques, including a custom Kafka producer, Snowflake data warehousing, dimensional modeling using DBT, and cloud-hosting on AWS.
+- **Tools & Techniques**: Employed modern data engineering tools and techniques, including a custom Kafka producer, Snowflake data warehousing, dimensional modeling using dbt, and cloud-hosting on AWS.
 <p align="center">
   <img src="https://github.com/ericbjames/ELT-chess-project/assets/101911329/32c16a08-86b3-4c21-9835-fbc1ebf4ee0b" width='900'>
 </p>
@@ -39,7 +32,7 @@ My path here is a little unusual, and it's become my favorite thing about how I 
 <code><img height="30" title="Databricks" alt="Databricks" src="https://github.com/ericbjames/ericbjames/assets/101911329/46efad86-3771-47b2-b069-855e4a9c3056"></code>
 <code><img height="30" title="Tableau" alt="Tableau" src="https://github.com/ericbjames/ericbjames/assets/101911329/da654312-2f1c-40be-a613-13a2954fa63c"></code>
 - **Project Overview**: Developed a data engineering pipeline transforming raw data from the Northwind public database into actionable insights visualized on a Tableau dashboard.
-- **Tools & Techniques**: Utilized Airbyte for data integration, orchestrated workflows using Databricks, and applied dimensional modeling use Spark SQL.
+- **Tools & Techniques**: Utilized Airbyte for data integration, orchestrated workflows using Databricks, and applied dimensional modeling using Spark SQL.
 <p align="center">
   <img src="https://user-images.githubusercontent.com/101911329/229883209-f24c71ab-f562-41ef-b07f-0a62ceebada3.png" width='900'>
 </p>
@@ -57,9 +50,8 @@ My path here is a little unusual, and it's become my favorite thing about how I 
 
 
   
-## Personal Interests
-Beyond my professional life, I enjoy...
-- Day-hiking mountains & volcanos
-- Running and Lifting
-- Speed solving Rubik's Cubes
-- Any Competitive FPS game
+## Beyond my professional life, I enjoy...
+
+- Trail-Running and Lifting
+- Growing my faith in Jesus
+- Competitive fps games
