@@ -2,7 +2,8 @@
   <img width="1000" alt="Eric James" src="https://github.com/ericbjames/ericbjames/assets/101911329/10ea169a-01c6-47c8-ade1-f7fe25dfede7">
 </p>
 
-I began at Apple in People Ops and L&D Analytics, on the business side of the data. Over time I realized I liked building the pipelines and models for data more than the statistical analysis on top, so I went deep through [Data Engineering Camp](https://dataengineercamp.com/). Today I'm a Data Engineer at The Family Security Plan. The projects below are where that started.
+Hi, I'm Eric! 
+I began at Apple in People Ops and L&D Analytics, on the business side of the data. Over time I realized I liked building the pipelines and data models underneath it all more than the statistical analysis on top, so I went deep through [Data Engineering Camp](https://dataengineercamp.com/). Today I'm a Data Engineer at The Family Security Plan, and working on the business side first still shapes how I build. The projects below are where my DE journey began.
 
 ### How to reach me
 - LinkedIn: https://www.linkedin.com/in/ericbjames/
